@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Go-1.26-00ADD8?style=flat-square&logo=go&logoColor=white">
   <img src="https://img.shields.io/badge/license-BSD--3--Clause-0A6E96?style=flat-square">
   <a href="https://go-coff.github.io/"><img src="https://img.shields.io/badge/site-go--coff.github.io-0079A8?style=flat-square"></a>
-  <a href="https://go-coff.github.io/docs/"><img src="https://img.shields.io/badge/docs-mkdocs-0079A8?style=flat-square"></a>
+  <a href="https://go-coff.github.io/docs/"><img src="https://img.shields.io/badge/docs-hugo-0079A8?style=flat-square"></a>
 </p>
 
 ## What this is
